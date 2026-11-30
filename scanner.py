@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # СР №6. Мій сканер вразливостей: шукає SQL-ін'єкції, XSS, CSRF і слабкі заголовки.
-# Використовую тільки стандартні модулі Python, щоб нічого не встановлювати.
+# Використовую тільки стандартні модулі Python, щоб нічого не встановлювати
 
 import argparse, difflib, html, http.cookiejar, ipaddress, json, re, secrets, socket
 import sys, time, urllib.error, urllib.parse, urllib.request
