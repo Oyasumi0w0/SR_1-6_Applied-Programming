@@ -1,5 +1,5 @@
 # Мій тестовий сайт з навмисними помилками, щоб було що сканувати.
-# Працює тільки на 127.0.0.1, лише для навчання.
+# Працює тільки на 127.0.0.1, лише для навчання
 
 import html, secrets, sqlite3, sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
